@@ -1,8 +1,11 @@
 site:
   title: homepage
   author: SYSTEM-RAM-OP
-  baseURL: http://localhost:1717
+  baseURL: https://blo-g.us.ci/
   language: zh-cn
+  keywords:
+    - blo-g.us.ci
+    - SYSTEM-RAM-OP
 
 content:
   store: file
@@ -16,3 +19,12 @@ publish:
     - https://explore.kite.plus/api/v1/ping
 theme:
   name: vane
+plugins:
+  enabled:
+    - analytics
+    - math
+    - video
+  settings:
+    analytics:
+      provider: umami
+      umami_id: e8a20114-a662-4f0c-8492-5a530e2c7219
