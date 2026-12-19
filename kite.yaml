@@ -19,6 +19,21 @@ publish:
     - https://explore.kite.plus/api/v1/ping
 theme:
   name: vane
+  settings:
+    announcement: true
+    actions:
+      - label: 友情链接
+        url: /friends-link/
+    badge_tag: "1.0"
+    badge_text: 恭喜你, 发现了SYSTEM-RAM-OP的官网
+    hero_text: 一个友情链接的官网
+    hero_title: |-
+      *Hello*
+      My Friends
+    copyright: © 2026 SYSTEM-RAM-OP
+    social:
+      email: mmmh74mmmh@gmail.com
+      github: https://github.com/SYSTEM-RAM-OP
 plugins:
   enabled:
     - analytics
