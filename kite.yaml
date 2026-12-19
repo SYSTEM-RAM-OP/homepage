@@ -42,4 +42,5 @@ plugins:
   settings:
     analytics:
       provider: umami
-      umami_id: e8a20114-a662-4f0c-8492-5a530e2c7219
+      umami_id: 9350dc39-54fb-406b-ae77-e0fd97e0035c
+      umami_script: https://umami.blo-g.us.ci/script.js
