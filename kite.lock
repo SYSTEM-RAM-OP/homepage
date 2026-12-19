@@ -1,0 +1,14 @@
+# Written by Kite: the Kite release this site builds with, which kitew
+# runs, and where each theme and plugin installed from an index came from.
+# Their files are in themes/ and plugins/.
+lockfileVersion: 1
+kite:
+  version: 0.1.12
+  checksums: sha256:1e4eeb06bcc9e50828e0cec83455c5171bd6dfe897a92a79e3b47f980457618d
+themes:
+  vane:
+    version: 1.0.2
+    source: https://cdn.jsdelivr.net/gh/kite-plus/apps@main/index.json
+    resolved: https://cdn.jsdelivr.net/gh/kite-plus/apps@theme-vane-1.0.2/vane-1.0.2.zip
+    checksum: sha256:e7ac176cb036d1ffd135304d31a18722fafd53e10c3d5bbb520d7807b89d3639
+    tree: sha256:7ff133c7b381f021de1ef6cc09c7d222ce1ceba2a3f82516694191485e58ef74
